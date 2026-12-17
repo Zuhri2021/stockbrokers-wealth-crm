@@ -1,0 +1,23 @@
+﻿# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment variables & local secrets
+.env
+.env.*
+!.env.example
+
+# Local data dumps & logs
+*.csv
+*.parquet
+*.log
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
