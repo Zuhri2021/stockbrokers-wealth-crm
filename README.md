@@ -9,13 +9,13 @@ An end-to-end data engineering and business intelligence pipeline modeling an In
 
 ## Dashboard Previews
 ### Page 1 — Executive Overview
-![Executive Overview](docs/screenshots/page1_executive.png)
+![Executive Overview](docs/screenshots/executive wealth & brokerage overview.png)
 
 ### Page 2 — Client Segmentation & Portfolio Mix
-![Client Segmentation](docs/screenshots/page2_segmentation.png)
+![Client Segmentation](docs/screenshots/client segmentation, retention & liquidity.png)
 
 ### Page 3 — Advisor Performance & CRM Execution
-![Advisor Performance](docs/screenshots/page3_advisor_performance.png)
+![Advisor Performance](docs/screenshots/advisor performance & crm activity.png)
 
 ## How to Run Locally
 1. Create and activate a virtual environment, then install dependencies:
@@ -23,4 +23,6 @@ An end-to-end data engineering and business intelligence pipeline modeling an In
    python -m venv .venv
    .\.venv\Scripts\Activate.ps1
    pip install -r requirements.txt
-Copy .env.example to .env and fil
+2. Copy .env.example to .env and fill in your local PostgreSQL credentials:
+    Copy-Item .env.example .env
+3. Run your Python ingestion script and SQL scripts (bronze -> silver -> gold), then refresh the .pbix file in Power BI Desktop.
